@@ -1,0 +1,481 @@
+[2026-06-27T14:23:40.752710] Call #1 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 232 characters
+JSON Mode: False
+Total Calls: 1
+--------------------------------------------------
+[2026-06-27T14:23:41.194094] Call #2 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 232 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 18.823181433s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 18
+}
+]
+Total Calls: 2
+--------------------------------------------------
+[2026-06-27T14:24:00.685906] Call #3 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 3
+--------------------------------------------------
+[2026-06-27T14:24:00.881086] Call #4 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 59.134033572s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 59
+}
+]
+Total Calls: 4
+--------------------------------------------------
+[2026-06-27T14:40:30.676181] Call #5 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 232 characters
+JSON Mode: False
+Total Calls: 5
+--------------------------------------------------
+[2026-06-27T14:40:31.300160] Call #6 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 232 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 28.895494786s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 28
+}
+]
+Total Calls: 6
+--------------------------------------------------
+[2026-06-27T15:14:03.768627] Call #7 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 232 characters
+JSON Mode: False
+Total Calls: 7
+--------------------------------------------------
+[2026-06-27T15:14:04.238435] Call #8 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 232 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 55.781419733s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 55
+}
+]
+Total Calls: 8
+--------------------------------------------------
+[2026-06-27T15:32:16.195227] Call #9 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 9
+--------------------------------------------------
+[2026-06-27T15:32:16.669648] Call #10 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 43.351489102s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 43
+}
+]
+Total Calls: 10
+--------------------------------------------------
+[2026-06-27T15:35:45.746671] Call #11 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 11
+--------------------------------------------------
+[2026-06-27T15:35:46.214753] Call #12 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 13.810546118s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 13
+}
+]
+Total Calls: 12
+--------------------------------------------------
+[2026-06-27T15:37:45.858715] Call #13 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 13
+--------------------------------------------------
+[2026-06-27T15:37:46.234851] Call #14 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 13.781620098s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 13
+}
+]
+Total Calls: 14
+--------------------------------------------------
+[2026-06-27T15:44:56.984137] Call #15 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 15
+--------------------------------------------------
+[2026-06-27T15:44:57.662137] Call #16 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 2.536889554s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 2
+}
+]
+Total Calls: 16
+--------------------------------------------------
+[2026-06-27T15:49:08.408718] Call #17 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 17
+--------------------------------------------------
+[2026-06-27T15:49:09.138648] Call #18 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 51.109022024s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 51
+}
+]
+Total Calls: 18
+--------------------------------------------------
+[2026-06-27T15:55:46.390925] Call #19 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 19
+--------------------------------------------------
+[2026-06-27T15:55:47.040146] Call #20 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 12.976926624s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 12
+}
+]
+Total Calls: 20
+--------------------------------------------------
+[2026-06-27T16:04:05.456483] Call #21 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 21
+--------------------------------------------------
+[2026-06-27T16:04:05.922547] Call #22 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 54.09162429s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 54
+}
+]
+Total Calls: 22
+--------------------------------------------------
+[2026-06-27T16:06:22.821882] Call #23 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 23
+--------------------------------------------------
+[2026-06-27T16:06:23.385758] Call #24 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 36.701294329s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 36
+}
+]
+Total Calls: 24
+--------------------------------------------------
+[2026-06-27T16:07:43.024614] Call #25 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+Total Calls: 25
+--------------------------------------------------
+[2026-06-27T16:07:43.442621] Call #26 - Type: ask_ai
+System Instruction: You are a professional, realistic, and polite job interviewer. 
+Your goal is to conduct a mock job i...
+Prompt Length: 237 characters
+JSON Mode: False
+ERROR: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.5-flash
+Please retry in 16.601551759s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-3.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 20
+}
+, retry_delay {
+  seconds: 16
+}
+]
+Total Calls: 26
+--------------------------------------------------
